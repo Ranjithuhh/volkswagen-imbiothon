@@ -1,24 +1,37 @@
 # Project Log — Volkswagen Imbiothon
 
 **Student:** Ranjithkumar M  
-**Week:** 1 (21–26 December 2026)  
-**Actual start / update date:** [Enter actual date]
+**Challenge:** Volkswagen Imbiothon  
+**Activity Date:** 29 December 2026
 
-## Project objective
-Build a foundation in computing fundamentals and maintain a clear record of learning activities and baseline results.
+*Week 1 catch-up documentation.*
 
-## Activity log
+## Project Objective
+To understand basic computing fundamentals and practise file management through Python programming.
 
-| Actual date | Activity completed | Output / evidence | Notes |
-|---|---|---|---|
-| [Date] | Reviewed computing fundamentals | [Notes / screenshot] | [Reflection] |
-| [Date] | Practised basic file and folder concepts | [Exercise output] | [Reflection] |
-| [Date] | Ran the file handling demonstration | [Actual terminal output] | [Reflection] |
+## Activities Completed
 
-## Current status
-[Describe what has actually been completed. Separate completed work from planned work.]
+| Date | Activity | Result |
+|---|---|---|
+| 29-12-2026 | Created GitHub project repository | Completed |
+| 29-12-2026 | Reviewed basic computing and file-handling concepts | Completed |
+| 29-12-2026 | Executed Python file-handling program | Successful |
+| 29-12-2026 | Created and read a sample text file | Successful |
 
-## Next steps
-- Review operating-system and file-management basics.
-- Practise safe command-line navigation.
-- Continue documenting practical exercises.
+## Practical Implementation
+Developed a Python program to:
+- Create a sample directory.
+- Generate a text file.
+- Write information into the file.
+- Read and display the stored contents.
+- Check file existence and size.
+
+## Learning Outcomes
+- Understood basic file operations.
+- Practised Python's pathlib module.
+- Learned how programs interact with files and directories.
+
+## Future Improvements
+- Learn more about operating systems.
+- Practise command-line operations.
+- Explore computing fundamentals in greater depth.
